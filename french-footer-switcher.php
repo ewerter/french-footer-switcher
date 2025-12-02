@@ -296,8 +296,8 @@ class French_Footer_Switcher {
     }
     
     public function inject_french_footer_html() {
-        $logo_url = 'https://mib.mzk.mybluehost.me/wp-content/uploads/2025/11/CUPENSnobg.png';
-        $logo2_url = 'https://mib.mzk.mybluehost.me/wp-content/uploads/2025/11/Logo-LTC-Committee-Circle.png';
+        $logo_url = wp_upload_dir()['baseurl'] . '/2025/11/CUPE-NS-White-Logo_Version-2-2.png';
+        $logo2_url =  wp_upload_dir()['baseurl'] . '/2025/11/Logo-LTC-Committee-Circle.png';
         $instagram_url = 'https://www.instagram.com/cupenovascotia/?hl=en';
         $twitter_url = 'https://x.com/cupenat';
         $bluesky_url = 'https://bsky.app/profile/cupens.bsky.social';
